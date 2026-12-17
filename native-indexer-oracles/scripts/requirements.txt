@@ -60,7 +60,7 @@ jmespath==1.0.1
 jsonschema==4.23.0
 jsonschema-specifications==2024.10.1
 leb128==1.0.8
-loguru==0.7.3
+loguru==0.8.0
 lru-dict==1.2.0
 MarkupSafe==3.0.2
 mnemonic==0.20
