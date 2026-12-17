@@ -96,7 +96,7 @@ python-bitcoinrpc==1.0
 python-graphql-client==0.4.3
 pytonlib==0.0.64
 pyunormalize==16.0.0
-PyYAML==6.0.2
+PyYAML==6.0.5
 referencing==0.36.2
 regex==2024.11.6
 requests==2.33.0
