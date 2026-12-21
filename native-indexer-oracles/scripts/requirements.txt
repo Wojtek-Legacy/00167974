@@ -25,7 +25,7 @@ click==8.3.3  # CVE-2026-7246
 coincurve==20.0.0
 crc16==0.1.1
 crc32c==2.7.1
-cryptography==46.0.7
+cryptography==50.0.0
 cytoolz==1.0.1
 ecdsa==0.19.1
 eciespy==0.4.3
